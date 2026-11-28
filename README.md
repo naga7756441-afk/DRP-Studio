@@ -1,44 +1,35 @@
-===============================================================
+====================================
  DRP Studio  &  EXE Bundler
-===============================================================
+====================================
  
-Две небольшие программы на Python. Сторонних библиотек для работы
-не требуют (кроме сборки .exe и конвертации иконок — см. ниже).
+Two small Python programs. They need no third-party libraries to
+run (except for building the .exe and converting icons - see below).
  
  
 ---------------------------------------------------------------
- DRP Studio — свой Discord Rich Presence
+ DRP Studio - custom Discord Rich Presence
 ---------------------------------------------------------------
  
-Задаёт твой собственный статус в Discord: текст, картинки, GIF,
-кнопки и таймер. Связь с Discord идёт напрямую через локальный
-канал (IPC), токен или бот не нужны.
+Sets your own Discord status: text, images, GIFs, buttons and a
+timer. It talks to Discord directly over the local channel (IPC) -
+no token or bot required.
  
-Что умеет:
-  - Две строки текста (details и state). Несколько строк в поле =
-    анимация: кадры сменяют друг друга.
-  - Подстановки в тексте: {time} — время, {date} — дата,
-    {uptime} — сколько работает.
-  - Большая и маленькая картинки, каждая со своей подсказкой.
-    Несколько картинок = слайдшоу (фото 1 -> 2 -> 3).
-  - Свои фото и GIF из файлов (кнопка "Add file..."): файл
-    загружается на catbox.moe и ссылка вставляется автоматически.
-  - До двух кнопок со ссылками (их видят другие люди).
-  - Таймер "elapsed 00:00".
+Features:
+  - Two text lines (details and state). Several lines in a field =
+    animation: the frames switch one after another.
+  - Placeholders in text: {time} - clock, {date} - date,
+    {uptime} - running time.
+  - Large and small image, each with its own hover text.
+    Several images = slideshow (photo 1 -> 2 -> 3).
+  - Your own photos and GIFs from files ("Add file..." button):
+    the file is uploaded to catbox.moe and the link is inserted
+    automatically.
+  - Up to two buttons with links (other people can see them).
+  - "elapsed 00:00" timer.
  
-Как запустить:
-  1. Открой discord.com/developers/applications, создай
-     Application, скопируй Application ID. Имя приложения будет
-     видно в статусе ("Playing ...").
-  2. Открой десктопный Discord (не браузерную версию).
-  3. python DRP_Studio.py
-  4. Вставь Application ID (по умолчанию уже вписан твой) и
-     нажми Start.
- 
-Важно:
-  - Ссылки catbox публичные — личные фото туда лучше не грузить.
-  - Discord не обновляет статус слишком часто. 15 секунд на кадр
-    надёжно, меньше — может пропускать.
-  - GIF по ссылке обычно анимируется, но это решает Discord.
-  - Свои кнопки на собственном профиле ты не увидишь — это норма.
- 
+Notes:
+  - catbox links are public - don't upload private photos there.
+  - Discord won't update the status too often. 15 seconds per
+    frame is reliable; less may be dropped.
+  - A GIF from a link usually animates, but that's up to Discord.
+  - You won't see your own buttons on your own profile - normal.
