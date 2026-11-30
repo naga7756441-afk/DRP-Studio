@@ -1,11 +1,3 @@
-====================================
- DRP Studio  &  EXE Bundler
-====================================
- 
-Two small Python programs. They need no third-party libraries to
-run (except for building the .exe and converting icons - see below).
- 
- 
 ---------------------------------------------------------------
  DRP Studio - custom Discord Rich Presence
 ---------------------------------------------------------------
